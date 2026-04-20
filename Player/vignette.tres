@@ -1,0 +1,13 @@
+[gd_resource type="Shader" format=3 uid="uid://sxg4f8r34erd"]
+
+[resource]
+code = "shader_type canvas_item;
+
+uniform float intensity : hint_range(0.0, 1.0) = 0.0;
+uniform float softness : hint_range(0.0, 1.0) = 0.5;
+
+void fragment() {
+    float dist = distance(UV, vec2(0.5));
+    float vignette = smoothstep(0.5 - softness, 0.5 + softness, dist * intensity);
+    COLOR = vec4(0.0, 0.0, 0.0, vignette); // Black color with alpha based on distance
+}"

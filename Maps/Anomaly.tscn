@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b4ocoe58il00r"]
+
+[ext_resource type="Script" uid="uid://dmd4n6lxvgp7d" path="res://Maps/anomaly.gd" id="1_24ce2"]
+[ext_resource type="Texture2D" uid="uid://c0s4i4sc3vwop" path="res://Sprites/GLITCH.png" id="2_24ce2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rj5mp"]
+size = Vector2(120, 105)
+
+[node name="Anomaly" type="Area2D" unique_id=265630879 groups=["Anomalies"]]
+process_mode = 3
+script = ExtResource("1_24ce2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1967415935]
+scale = Vector2(2, 2)
+texture = ExtResource("2_24ce2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=202783351]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_rj5mp")

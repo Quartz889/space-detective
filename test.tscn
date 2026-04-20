@@ -1,0 +1,663 @@
+[gd_scene format=3 uid="uid://dcdyjooawusm7"]
+
+[ext_resource type="Script" uid="uid://cikov802hi8ft" path="res://test.gd" id="1_37kl0"]
+[ext_resource type="Resource" uid="uid://bxkre8eslf5ic" path="res://Clues/1.tres" id="2_a3se8"]
+[ext_resource type="Resource" uid="uid://dgoxkn3gfq3lb" path="res://Clues/2.tres" id="3_uty7l"]
+[ext_resource type="Resource" uid="uid://bj4b6jyv1hh6i" path="res://Clues/3.tres" id="4_45l4g"]
+[ext_resource type="Resource" uid="uid://uilrg1h1iql4" path="res://Clues/4.tres" id="5_4uo0j"]
+[ext_resource type="Resource" uid="uid://bavlhpr6y5dcg" path="res://Clues/5.tres" id="6_vxl6d"]
+[ext_resource type="Resource" uid="uid://g7yjgqkce4m0" path="res://Clues/6.tres" id="7_eski5"]
+[ext_resource type="Resource" uid="uid://b0foiv6bjftff" path="res://Clues/7.tres" id="8_pdf00"]
+[ext_resource type="Resource" uid="uid://q4tgdl0wychd" path="res://Clues/8.tres" id="9_a6gra"]
+[ext_resource type="Resource" uid="uid://bhnsjpi0d4mc1" path="res://Clues/9.tres" id="10_dwqlq"]
+[ext_resource type="Resource" uid="uid://n14sneh7w502" path="res://Clues/10.tres" id="11_15c7i"]
+[ext_resource type="Resource" uid="uid://ccc83kif34v2u" path="res://Clues/11.tres" id="12_xpeyw"]
+[ext_resource type="Resource" uid="uid://du4ca6axi1f45" path="res://Clues/12.tres" id="13_dpmuy"]
+[ext_resource type="Resource" uid="uid://bbc7tbhq5c34b" path="res://Clues/13.tres" id="14_yww54"]
+[ext_resource type="Resource" uid="uid://dc6705i8imlhw" path="res://Clues/14.tres" id="15_j75vh"]
+[ext_resource type="Resource" uid="uid://cg6hitjs181qb" path="res://Clues/15.tres" id="16_rrpoi"]
+[ext_resource type="Script" uid="uid://mabv8dwjlxw" path="res://Scripts/signature.gd" id="17_uty7l"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="18_45l4g"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_45l4g"]
+bg_color = Color(0.003921569, 0, 0.24313726, 0.627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_45l4g"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4uo0j"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_vxl6d"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_eski5"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_pdf00"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_a6gra"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dwqlq"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_15c7i"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xpeyw"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dpmuy"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_yww54"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_j75vh"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_rrpoi"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_34fux"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ppv7d"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_naet1"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6qlrc"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_shobf"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lb1cv"]
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4uo0j"]
+bg_color = Color(0.003921569, 0, 0.24313726, 0.627451)
+
+[sub_resource type="Animation" id="Animation_4uo0j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("black:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("black:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vxl6d"]
+resource_name = "fade_out"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("black:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("black:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.06666666, 2.8666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2.9333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"change_level"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_eski5"]
+_data = {
+&"RESET": SubResource("Animation_4uo0j"),
+&"fade_out": SubResource("Animation_vxl6d")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vxl6d"]
+bg_color = Color(0.0031203872, 0, 0.107576974, 1)
+
+[node name="Test" type="Control" unique_id=885816764]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_37kl0")
+clues = [ExtResource("3_uty7l"), ExtResource("2_a3se8"), ExtResource("4_45l4g"), ExtResource("5_4uo0j"), ExtResource("6_vxl6d"), ExtResource("7_eski5"), ExtResource("8_pdf00"), ExtResource("9_a6gra"), ExtResource("10_dwqlq"), ExtResource("11_15c7i"), ExtResource("12_xpeyw"), ExtResource("13_dpmuy"), ExtResource("14_yww54"), ExtResource("15_j75vh"), ExtResource("16_rrpoi")]
+correct_answers = Array[String](["RSS Calypso", "Voss Extraction Group", "Captain J. Osei", "Silo Station", "organism of unknown origin", "Majority vote", "Okafor", "Electromagnetic signals", "Jorin", "Old Survey Band 7", "The reactor housing", "Lure it into the reactor housing and seal it", "Partally succeeded"])
+
+[node name="Panel" type="Panel" parent="." unique_id=132386850]
+layout_mode = 0
+offset_right = 907.0
+offset_bottom = 802.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_45l4g")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=523501648]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 1.0
+offset_right = 890.0
+offset_bottom = 584.0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=1772603947]
+layout_mode = 2
+text = "INTERSTELLAR SALVAGE AUTHORITY"
+label_settings = SubResource("LabelSettings_45l4g")
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer" unique_id=2106908952]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1542115228]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer" unique_id=1852099643]
+layout_mode = 2
+text = "Vesel name"
+label_settings = SubResource("LabelSettings_4uo0j")
+
+[node name="OptionButton" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer" unique_id=982725889]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "RSS Calypso"
+popup/item_0/id = 0
+popup/item_1/text = "RSS Meridian"
+popup/item_1/id = 1
+popup/item_2/text = "RSS Silo"
+popup/item_2/id = 2
+popup/item_3/text = "RSS Vanguard"
+popup/item_3/id = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=255672803]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer2" unique_id=46752041]
+layout_mode = 2
+text = "Registered Operator"
+label_settings = SubResource("LabelSettings_vxl6d")
+
+[node name="OptionButton2" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer2" unique_id=182227356]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Voss Extraction Group"
+popup/item_0/id = 0
+popup/item_1/text = "Extraction Group Hardt"
+popup/item_1/id = 1
+popup/item_2/text = "Extraction Group Osei"
+popup/item_2/id = 2
+popup/item_3/text = "Extraction Group Belt"
+popup/item_3/id = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=630858501]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer3" unique_id=739270215]
+layout_mode = 2
+text = "Commanding Officer"
+label_settings = SubResource("LabelSettings_eski5")
+
+[node name="OptionButton3" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer3" unique_id=1799882856]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Captain J. Osei"
+popup/item_0/id = 0
+popup/item_1/text = "Captain Lena Dusk"
+popup/item_1/id = 1
+popup/item_2/text = "Captain Petra Annis"
+popup/item_2/id = 2
+popup/item_3/text = "Captain Henrik Vael"
+popup/item_3/id = 3
+
+[node name="Label3" type="Label" parent="Panel/VBoxContainer" unique_id=942119843]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=376553313]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer4" unique_id=2145815060]
+layout_mode = 2
+text = "The crew made a stop at"
+label_settings = SubResource("LabelSettings_pdf00")
+
+[node name="OptionButton3" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer4" unique_id=1091243781]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Silo Station"
+popup/item_0/id = 0
+popup/item_1/text = "Ceres Station"
+popup/item_1/id = 1
+popup/item_2/text = "Titan Station"
+popup/item_2/id = 2
+popup/item_3/text = "Voss Relay"
+popup/item_3/id = 3
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=457298626]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer5" unique_id=1507479605]
+layout_mode = 2
+text = "They discovered a living"
+label_settings = SubResource("LabelSettings_a6gra")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer5" unique_id=948204653]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "organism of unknown origin"
+popup/item_0/id = 0
+popup/item_1/text = "geological formation"
+popup/item_1/id = 1
+popup/item_2/text = "dormant machine"
+popup/item_2/id = 2
+popup/item_3/text = "human survivor"
+popup/item_3/id = 3
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=512421309]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer6" unique_id=422541720]
+layout_mode = 2
+text = "The descision to bring it aboard was "
+label_settings = SubResource("LabelSettings_dwqlq")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer6" unique_id=712647715]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "Unanimous"
+popup/item_0/id = 0
+popup/item_1/text = "Majority vote"
+popup/item_1/id = 1
+popup/item_2/text = "Unilateral"
+popup/item_2/id = 2
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1697229193]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer7" unique_id=1283943209]
+layout_mode = 2
+text = "The crew member who voted against was"
+label_settings = SubResource("LabelSettings_15c7i")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer7" unique_id=1320779285]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Okafor"
+popup/item_0/id = 0
+popup/item_1/text = "Jorin"
+popup/item_1/id = 1
+popup/item_2/text = "Lena"
+popup/item_2/id = 2
+popup/item_3/text = "Petra"
+popup/item_3/id = 3
+
+[node name="Label4" type="Label" parent="Panel/VBoxContainer" unique_id=1428225682]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=231753790]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/HBoxContainer8" unique_id=996616309]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer8" unique_id=1266956128]
+layout_mode = 2
+text = "The organism's primary sense is sensitivity to"
+label_settings = SubResource("LabelSettings_xpeyw")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer8" unique_id=18248376]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Electromagnetic signals"
+popup/item_0/id = 0
+popup/item_1/text = "Heat"
+popup/item_1/id = 1
+popup/item_2/text = "Movement"
+popup/item_2/id = 2
+popup/item_3/text = "Light"
+popup/item_3/id = 3
+
+[node name="HBoxContainer9" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=938698324]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/HBoxContainer9" unique_id=502583424]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer9" unique_id=223747349]
+layout_mode = 2
+text = "The cew member who attempted to contact outside parties was"
+label_settings = SubResource("LabelSettings_dpmuy")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer9" unique_id=821165653]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Petra"
+popup/item_0/id = 0
+popup/item_1/text = "Lena"
+popup/item_1/id = 1
+popup/item_2/text = "Osei"
+popup/item_2/id = 2
+popup/item_3/text = "Jorin"
+popup/item_3/id = 3
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1861889172]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/HBoxContainer10" unique_id=1106292228]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer10" unique_id=29668703]
+layout_mode = 2
+text = "The frequency she believed recieved a response was"
+label_settings = SubResource("LabelSettings_yww54")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer10" unique_id=1260788877]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Old Survey Band 7"
+popup/item_0/id = 0
+popup/item_1/text = "ISA Emergency Channel 7"
+popup/item_1/id = 1
+popup/item_2/text = "Old Survey Band 3"
+popup/item_2/id = 2
+popup/item_3/text = "Belt Miners Independent Freq."
+popup/item_3/id = 3
+
+[node name="HBoxContainer11" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1838674303]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/HBoxContainer11" unique_id=1612457834]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer11" unique_id=1650946351]
+layout_mode = 2
+text = "The discovered organism is known to avoid"
+label_settings = SubResource("LabelSettings_j75vh")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer11" unique_id=629007252]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "The reactor housing"
+popup/item_0/id = 0
+popup/item_1/text = "The medical bay"
+popup/item_1/id = 1
+popup/item_2/text = "The cargo hold"
+popup/item_2/id = 2
+popup/item_3/text = "The bridge"
+popup/item_3/id = 3
+
+[node name="HBoxContainer12" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1460402081]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer12" unique_id=140058122]
+layout_mode = 2
+text = "The plan was to"
+label_settings = SubResource("LabelSettings_rrpoi")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer12" unique_id=149454227]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Lure it into the reactor housing and seal it"
+popup/item_0/id = 0
+popup/item_1/text = "Destroy it using the ship's thermite charges"
+popup/item_1/id = 1
+popup/item_2/text = "Vent it through the airlock"
+popup/item_2/id = 2
+popup/item_3/text = "Starve it by going completely dark"
+popup/item_3/id = 3
+
+[node name="HBoxContainer13" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=130068159]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer13" unique_id=2127389962]
+layout_mode = 2
+text = "The plan"
+label_settings = SubResource("LabelSettings_34fux")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer13" unique_id=750057441]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "Partally succeeded"
+popup/item_0/id = 0
+popup/item_1/text = "Succeeded"
+popup/item_1/id = 1
+popup/item_2/text = "Failed"
+popup/item_2/id = 2
+
+[node name="Label5" type="Label" parent="Panel/VBoxContainer" unique_id=271148032]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer14" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=340538326]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer14" unique_id=19891830]
+layout_mode = 2
+text = "I, "
+label_settings = SubResource("LabelSettings_ppv7d")
+
+[node name="LineEdit" type="LineEdit" parent="Panel/VBoxContainer/HBoxContainer14" unique_id=1224297855]
+layout_mode = 2
+placeholder_text = "name"
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer/HBoxContainer14" unique_id=1749399025]
+layout_mode = 2
+text = ", attending salvage operative, declare the above represents my finding without alteration or omission."
+label_settings = SubResource("LabelSettings_naet1")
+
+[node name="HBoxContainer15" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1868134482]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer15" unique_id=1271760797]
+layout_mode = 2
+text = "The incident should be classified as"
+label_settings = SubResource("LabelSettings_6qlrc")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer15" unique_id=2051673913]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "Accident"
+popup/item_0/id = 0
+popup/item_1/text = "Negligence"
+popup/item_1/id = 1
+popup/item_2/text = "Deliberate missconduct"
+popup/item_2/id = 2
+
+[node name="HBoxContainer16" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1000624073]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/HBoxContainer16" unique_id=1932422688]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer16/VBoxContainer" unique_id=1317985029]
+layout_mode = 2
+text = "Pending operative discretion, this report will be forwarded to"
+label_settings = SubResource("LabelSettings_shobf")
+
+[node name="OptionButton4" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer16/VBoxContainer" unique_id=582607207]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "ISA Ethics Committee"
+popup/item_0/id = 0
+popup/item_1/text = "Outer Belt Regulatory Council"
+popup/item_1/id = 1
+popup/item_2/text = "The Press"
+popup/item_2/id = 2
+
+[node name="HBoxContainer17" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1057917632]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer17" unique_id=1798061903]
+layout_mode = 2
+text = "Signature"
+label_settings = SubResource("LabelSettings_lb1cv")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel" unique_id=1078889531]
+visible = false
+layout_mode = 0
+offset_right = 513.0
+offset_bottom = 647.0
+theme_override_font_sizes/normal_font_size = 19
+bbcode_enabled = true
+text = "Vessel name
+Registered operator
+Commanding Officer
+
+The crew made a stop at:
+They discovered: a living
+The decision to bring it aboard was
+The crew member who voted against was:
+
+The organism's primary sens is sensitivity to:
+
+The member who attempted to contact outside parties was:
+The attempts were:
+
+The crew member who tracked the organism's behavior was:
+He discovered the organism avoids
+His plan was to:
+The plan
+
+At the time of this report the organism is:
+Its known vulnerability is
+
+I,              , attending salvage operative, declare the above represents my findings without alteration or omission.
+The incident should be classified as:
+Pending operative discretion, this report will be forwarded to:
+
+Signature:"
+
+[node name="Panel2" type="Panel" parent="." unique_id=1294259475]
+layout_mode = 0
+offset_left = 926.0
+offset_top = -3.0
+offset_right = 1440.0
+offset_bottom = 662.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4uo0j")
+
+[node name="up" type="Button" parent="Panel2" unique_id=1415526019]
+layout_mode = 0
+offset_left = 435.0
+offset_top = 236.0
+offset_right = 477.0
+offset_bottom = 278.0
+text = "up"
+
+[node name="down" type="Button" parent="Panel2" unique_id=1263951812]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 292.0
+offset_right = 489.0
+offset_bottom = 334.0
+text = "down"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel2" unique_id=1846543888]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 21.0
+offset_right = 420.0
+offset_bottom = 642.0
+theme_override_colors/default_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+bbcode_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Panel2" unique_id=969540370]
+position = Vector2(209.99995, 317.99997)
+scale = Vector2(0.092083335, 0.101875)
+
+[node name="Button" type="Button" parent="." unique_id=2011014941]
+layout_mode = 0
+offset_left = 1120.0
+offset_top = 719.0
+offset_right = 1240.0
+offset_bottom = 763.0
+text = "Send"
+
+[node name="Control" type="Control" parent="." unique_id=720517953]
+clip_contents = true
+anchors_preset = 0
+offset_left = 88.0
+offset_top = 719.0
+offset_right = 447.0
+offset_bottom = 762.0
+script = ExtResource("17_uty7l")
+
+[node name="Label" type="Label" parent="." unique_id=1683469637]
+layout_mode = 0
+offset_left = 91.0
+offset_top = 729.0
+offset_right = 377.0
+offset_bottom = 752.0
+text = "__________________________________________"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1267530329]
+anchor_mode = 0
+zoom = Vector2(0.8, 0.8)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=836026598]
+libraries/ = SubResource("AnimationLibrary_eski5")
+
+[node name="black" type="Sprite2D" parent="." unique_id=1330231244]
+visible = false
+z_index = 672
+position = Vector2(701.5, 452)
+scale = Vector2(15.03, 10.04)
+texture = ExtResource("18_45l4g")
+
+[node name="Panel3" type="Panel" parent="." unique_id=109933762]
+z_index = -9
+layout_mode = 0
+offset_left = -56.0
+offset_top = -127.0
+offset_right = 1651.0
+offset_bottom = 970.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vxl6d")
+
+[connection signal="button_down" from="Panel2/up" to="." method="_on_up_button_down"]
+[connection signal="button_down" from="Panel2/down" to="." method="_on_down_button_down"]
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]

@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://bvf6asy5tiisw"]
+
+[ext_resource type="Texture2D" uid="uid://cx0dkwi1d33q5" path="res://Sprites/STAR.png" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://dfyvpegwu4sb2" path="res://menu.gd" id="1_mae5d"]
+[ext_resource type="Texture2D" uid="uid://cr5eallyx5740" path="res://Sprites/ship_bg.png" id="2_ouk20"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="4_4hy44"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouk20"]
+bg_color = Color(0.0031203872, 0, 0.107576974, 1)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mae5d"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(49.77, 500, 15.005)
+direction = Vector3(-2.135, 0, 0)
+spread = 13.235
+initial_velocity_min = 1000.0
+initial_velocity_max = 1000.0
+gravity = Vector3(0, 98, 0)
+
+[sub_resource type="Animation" id="Animation_4hy44"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(846.04, 315.00003)]
+}
+
+[sub_resource type="Animation" id="Animation_ytr4m"]
+resource_name = "bg"
+length = 120.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 119.433334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(846.04, 315.00003), Vector2(-400, 315)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l48gv"]
+_data = {
+&"RESET": SubResource("Animation_4hy44"),
+&"bg": SubResource("Animation_ytr4m")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_mae5d"]
+font_size = 103
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="Animation" id="Animation_l48gv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("black:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_mae5d"]
+resource_name = "fade_in"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("black:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4hy44"]
+_data = {
+&"RESET": SubResource("Animation_l48gv"),
+&"fade_in": SubResource("Animation_mae5d")
+}
+
+[node name="Menu" type="Control" unique_id=129078355]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mae5d")
+
+[node name="Panel" type="Panel" parent="." unique_id=1125785921]
+z_index = -9
+layout_mode = 0
+offset_left = -56.0
+offset_top = -13.0
+offset_right = 1176.0
+offset_bottom = 682.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ouk20")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=654106458]
+z_index = -5
+position = Vector2(1216, 277)
+amount = 113
+texture = ExtResource("1_lti8b")
+lifetime = 2.0
+preprocess = 5.0
+process_material = SubResource("ParticleProcessMaterial_mae5d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1855000123]
+position = Vector2(846.04, 315.00003)
+scale = Vector2(22.375, 22.375)
+texture = ExtResource("2_ouk20")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1333489932]
+libraries/ = SubResource("AnimationLibrary_l48gv")
+
+[node name="Label" type="Label" parent="." unique_id=1675907486]
+layout_mode = 0
+offset_left = 206.0
+offset_top = 50.0
+offset_right = 994.0
+offset_bottom = 192.0
+text = "Space Detective"
+label_settings = SubResource("LabelSettings_mae5d")
+
+[node name="Button" type="Button" parent="." unique_id=1278579664]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 278.0
+offset_right = 665.0
+offset_bottom = 434.0
+theme_override_font_sizes/font_size = 108
+text = "Play"
+
+[node name="Button2" type="Button" parent="." unique_id=136152829]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 445.0
+offset_right = 669.0
+offset_bottom = 601.0
+theme_override_font_sizes/font_size = 108
+text = "Quit"
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=1665581642]
+libraries/ = SubResource("AnimationLibrary_4hy44")
+
+[node name="black" type="Sprite2D" parent="." unique_id=1636622263]
+z_index = 672
+position = Vector2(701.5, 969.0001)
+scale = Vector2(15.03, 20.380003)
+texture = ExtResource("4_4hy44")
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="." method="_on_button_2_button_down"]

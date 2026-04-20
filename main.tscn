@@ -1,0 +1,334 @@
+[gd_scene format=3 uid="uid://u5bgmo6w4phq"]
+
+[ext_resource type="PackedScene" uid="uid://ioitqr4v6mif" path="res://Maps/Ship.tscn" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://cx0dkwi1d33q5" path="res://Sprites/STAR.png" id="1_272bh"]
+[ext_resource type="PackedScene" uid="uid://dd5qii06gn7ca" path="res://Player/Player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://ccyqs8sy8d6lo" path="res://Scripts/camera.gd" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://d173y6xxwtdb4" path="res://Maps/RoomDetector.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://01sj56s6ua21" path="res://Maps/Clue.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://rsacvek1njaq" path="res://Maps/NoteUI.tscn" id="6_7mycd"]
+[ext_resource type="Resource" uid="uid://cg6hitjs181qb" path="res://Clues/15.tres" id="7_1u8w0"]
+[ext_resource type="Resource" uid="uid://n14sneh7w502" path="res://Clues/10.tres" id="7_82xsv"]
+[ext_resource type="Resource" uid="uid://bj4b6jyv1hh6i" path="res://Clues/3.tres" id="7_dg77c"]
+[ext_resource type="Resource" uid="uid://bxkre8eslf5ic" path="res://Clues/1.tres" id="7_kek77"]
+[ext_resource type="Resource" uid="uid://bavlhpr6y5dcg" path="res://Clues/5.tres" id="7_w48qg"]
+[ext_resource type="Resource" uid="uid://dc6705i8imlhw" path="res://Clues/14.tres" id="8_0odxb"]
+[ext_resource type="Resource" uid="uid://g7yjgqkce4m0" path="res://Clues/6.tres" id="8_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://qp6a751yw268" path="res://Maps/Monster.tscn" id="8_5vw27"]
+[ext_resource type="Resource" uid="uid://dgoxkn3gfq3lb" path="res://Clues/2.tres" id="8_efxa6"]
+[ext_resource type="Resource" uid="uid://ccc83kif34v2u" path="res://Clues/11.tres" id="8_getpj"]
+[ext_resource type="Resource" uid="uid://uilrg1h1iql4" path="res://Clues/4.tres" id="8_vivmo"]
+[ext_resource type="Resource" uid="uid://bbc7tbhq5c34b" path="res://Clues/13.tres" id="9_lswn8"]
+[ext_resource type="Resource" uid="uid://bhnsjpi0d4mc1" path="res://Clues/9.tres" id="9_ryguw"]
+[ext_resource type="Resource" uid="uid://du4ca6axi1f45" path="res://Clues/12.tres" id="10_a6jrf"]
+[ext_resource type="Resource" uid="uid://q4tgdl0wychd" path="res://Clues/8.tres" id="10_d13ii"]
+[ext_resource type="Resource" uid="uid://b0foiv6bjftff" path="res://Clues/7.tres" id="11_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://2s05ej0ynt26" path="res://Sprites/floor_clipboardt.png" id="21_a6jrf"]
+[ext_resource type="Texture2D" uid="uid://gk75lvlusgpx" path="res://Sprites/tablet.png" id="23_a6jrf"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="26_a6jrf"]
+[ext_resource type="PackedScene" uid="uid://dwkmoa6irbc7n" path="res://Maps/DoorGame.tscn" id="26_lswn8"]
+[ext_resource type="PackedScene" uid="uid://c56notbtqxev4" path="res://Maps/end_game.tscn" id="28_xuqvo"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_5vw27"]
+vertices = PackedVector2Array(1692.7422, -216.00781, 1665.2422, 868.9375, -117.46094, 858.0625, -61.5, -218.97656)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-71, -229, 1703, -226, 1675, 879, -128, 868)])
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_lswn8"]
+light_mode = 1
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ir24y"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(49.77, 500, 15.005)
+direction = Vector3(-2.135, 0, 0)
+spread = 13.235
+initial_velocity_min = 1000.0
+initial_velocity_max = 1000.0
+gravity = Vector3(0, 98, 0)
+
+[node name="Node2D" type="Node2D" unique_id=1747824448]
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=143042888]
+navigation_polygon = SubResource("NavigationPolygon_5vw27")
+
+[node name="Ship" parent="." unique_id=1554560499 instance=ExtResource("1_0xm2m")]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=294668819]
+visible = false
+scroll_scale = Vector2(0.1, 0.1)
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Parallax2D" unique_id=420965855]
+visible = false
+z_index = -5
+material = SubResource("CanvasItemMaterial_lswn8")
+use_parent_material = true
+position = Vector2(1618, 290)
+amount = 113
+texture = ExtResource("1_272bh")
+lifetime = 2.0
+preprocess = 5.0
+visibility_rect = Rect2(-2043.73, -644.7643, 2094.5698, 1708.0956)
+process_material = SubResource("ParticleProcessMaterial_ir24y")
+
+[node name="Player" parent="." unique_id=89035065 groups=["Player", "player"] instance=ExtResource("1_ig7tw")]
+position = Vector2(80, 311)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1696984695]
+script = ExtResource("3_h2yge")
+
+[node name="Rooms" type="Node2D" parent="." unique_id=296334226]
+
+[node name="RoomDetector" parent="Rooms" unique_id=1312666175 instance=ExtResource("4_1bvp3")]
+position = Vector2(145, 306.99997)
+scale = Vector2(9.679998, 9.240001)
+
+[node name="RoomDetector3" parent="Rooms" unique_id=108474894 instance=ExtResource("4_1bvp3")]
+position = Vector2(136.00002, 142)
+scale = Vector2(8.738268, 7.1199994)
+
+[node name="RoomDetector4" parent="Rooms" unique_id=933155761 instance=ExtResource("4_1bvp3")]
+position = Vector2(136, 469.00003)
+scale = Vector2(8.738268, 7.439999)
+
+[node name="RoomDetector5" parent="Rooms" unique_id=210918520 instance=ExtResource("4_1bvp3")]
+position = Vector2(279, 610.99994)
+scale = Vector2(7.338268, 7.6799994)
+
+[node name="RoomDetector6" parent="Rooms" unique_id=49650423 instance=ExtResource("4_1bvp3")]
+position = Vector2(480, 658)
+scale = Vector2(12.698268, 12.599997)
+
+[node name="RoomDetector7" parent="Rooms" unique_id=447302253 instance=ExtResource("4_1bvp3")]
+position = Vector2(463.00003, 468)
+scale = Vector2(14.338265, 7.7199945)
+
+[node name="RoomDetector8" parent="Rooms" unique_id=940005325 instance=ExtResource("4_1bvp3")]
+position = Vector2(750.00006, 515)
+scale = Vector2(14.338265, 12.319994)
+
+[node name="RoomDetector9" parent="Rooms" unique_id=1904842574 instance=ExtResource("4_1bvp3")]
+position = Vector2(944, 714)
+scale = Vector2(12.809023, 8.430904)
+
+[node name="RoomDetector10" parent="Rooms" unique_id=2139766989 instance=ExtResource("4_1bvp3")]
+position = Vector2(1040, 515)
+scale = Vector2(14.2090225, 12.510907)
+
+[node name="RoomDetector2" parent="Rooms" unique_id=1626522646 instance=ExtResource("4_1bvp3")]
+position = Vector2(385, 307.00003)
+scale = Vector2(14.199997, 9.16)
+
+[node name="RoomDetector13" parent="Rooms" unique_id=1791337234 instance=ExtResource("4_1bvp3")]
+position = Vector2(593, 307)
+scale = Vector2(6.839997, 9.159998)
+
+[node name="RoomDetector14" parent="Rooms" unique_id=1283346992 instance=ExtResource("4_1bvp3")]
+position = Vector2(955, 308)
+scale = Vector2(6.839997, 9.359998)
+
+[node name="RoomDetector15" parent="Rooms" unique_id=622631180 instance=ExtResource("4_1bvp3")]
+position = Vector2(1121, 306)
+scale = Vector2(9.399996, 9.08)
+
+[node name="RoomDetector18" parent="Rooms" unique_id=1128301516 instance=ExtResource("4_1bvp3")]
+position = Vector2(1320, 164)
+scale = Vector2(3.9498744, 6.1334424)
+
+[node name="RoomDetector20" parent="Rooms" unique_id=440185163 instance=ExtResource("4_1bvp3")]
+position = Vector2(1121, 116)
+scale = Vector2(9.399996, 10.919999)
+
+[node name="RoomDetector19" parent="Rooms" unique_id=1963650126 instance=ExtResource("4_1bvp3")]
+position = Vector2(957.00006, 92)
+scale = Vector2(6.919996, 8.48)
+
+[node name="RoomDetector16" parent="Rooms" unique_id=231195713 instance=ExtResource("4_1bvp3")]
+position = Vector2(1287, 306.99997)
+scale = Vector2(7.199996, 9.160003)
+
+[node name="RoomDetector17" parent="Rooms" unique_id=475545910 instance=ExtResource("4_1bvp3")]
+position = Vector2(1433.0001, 312)
+scale = Vector2(7.199996, 8.64)
+
+[node name="RoomDetector11" parent="Rooms" unique_id=1380407548 instance=ExtResource("4_1bvp3")]
+position = Vector2(459, 115)
+scale = Vector2(8.611425, 10.7680025)
+
+[node name="RoomDetector12" parent="Rooms" unique_id=824762287 instance=ExtResource("4_1bvp3")]
+position = Vector2(301.00003, 129)
+scale = Vector2(6.9714255, 9.528001)
+
+[node name="Clues" type="Node2D" parent="." unique_id=1006196615]
+
+[node name="Clue1" parent="Clues" unique_id=1088102523 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1144, 148)
+data = ExtResource("8_efxa6")
+is_note = true
+quick_text = "hgfdsdfgsfgdfsdgfgsd"
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue2" parent="Clues" unique_id=252414803 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(183, 385.99997)
+rotation = 0.78121203
+scale = Vector2(0.9081258, 1.0449331)
+data = ExtResource("7_kek77")
+is_note = true
+quick_image = ExtResource("21_a6jrf")
+
+[node name="Clue3" parent="Clues" unique_id=759889772 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(659, 594)
+data = ExtResource("7_dg77c")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(2, 2)
+
+[node name="Clue4" parent="Clues" unique_id=1851052760 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(880, 757)
+data = ExtResource("8_vivmo")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue5" parent="Clues" unique_id=283806207 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(271, 237)
+rotation = -0.5373038
+data = ExtResource("7_w48qg")
+is_note = true
+quick_image = ExtResource("21_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue6" parent="Clues" unique_id=999778957 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(402, 745)
+data = ExtResource("8_2cqfq")
+is_note = true
+quick_image = ExtResource("21_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue7" parent="Clues" unique_id=723945726 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(268, 171)
+rotation = 0.4822883
+data = ExtResource("11_1u8w0")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue8" parent="Clues" unique_id=1542143109 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1141, 599)
+rotation = -0.2414898
+data = ExtResource("10_d13ii")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue9" parent="Clues" unique_id=166481940 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1325, 156)
+rotation = -0.26814976
+data = ExtResource("9_ryguw")
+is_note = true
+quick_image = ExtResource("21_a6jrf")
+
+[node name="Clue10" parent="Clues" unique_id=785996168 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1031, 749)
+rotation = -0.28911817
+data = ExtResource("7_82xsv")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue11" parent="Clues" unique_id=858695072 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(248, 644)
+rotation = 0.5157572
+data = ExtResource("8_getpj")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue12" parent="Clues" unique_id=1975942012 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1007, 272)
+rotation = 0.39775804
+data = ExtResource("10_a6jrf")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue13" parent="Clues" unique_id=2119024834 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(63, 499)
+data = ExtResource("9_lswn8")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue14" parent="Clues" unique_id=1437400609 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(954, 146)
+rotation = 0.5779657
+data = ExtResource("8_0odxb")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Clue15" parent="Clues" unique_id=1715463950 instance=ExtResource("5_lquwl")]
+z_index = 14
+position = Vector2(1398, 311)
+data = ExtResource("7_1u8w0")
+is_note = true
+quick_image = ExtResource("23_a6jrf")
+use_manual_scale = true
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="Doors" type="Node2D" parent="." unique_id=144128652]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=698789816]
+color = Color(0.13725491, 0.13725491, 0.13725491, 1)
+
+[node name="NoteUi" parent="." unique_id=1555677808 instance=ExtResource("6_7mycd")]
+visible = false
+
+[node name="CharacterBody2D" parent="." unique_id=651466881 instance=ExtResource("8_5vw27")]
+position = Vector2(676.99994, 199.99997)
+collision_layer = 2
+collision_mask = 2
+speed = 150.0
+paranoia_threshold = 20.0
+teleport_distance = 250.0
+
+[node name="DoorGame" parent="." unique_id=423557164 groups=["doorgame"] instance=ExtResource("26_lswn8")]
+visible = false
+anomaly_scene = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1510669537]
+z_index = -61
+position = Vector2(762.00006, 461)
+scale = Vector2(22.1, 13.854999)
+texture = ExtResource("26_a6jrf")
+
+[node name="EndGame" parent="." unique_id=766550154 groups=["goon"] instance=ExtResource("28_xuqvo")]
+visible = false
+position = Vector2(46, 312)

@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://dtnhqg73dqqvj"]
+
+[ext_resource type="Texture2D" uid="uid://cx0dkwi1d33q5" path="res://Sprites/STAR.png" id="1_7bhn1"]
+[ext_resource type="Script" uid="uid://m6lgg8pwcv4e" path="res://Scripts/cutscene.gd" id="1_af1qv"]
+[ext_resource type="Script" uid="uid://dfjp6qgevrq5y" path="res://Scripts/rich_text_label.gd" id="2_dl562"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="2_pxf6e"]
+[ext_resource type="AudioStream" uid="uid://dc74t85rbmqg8" path="res://Sounds/speak.wav" id="3_af1qv"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ir24y"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(49.77, 500, 15.005)
+direction = Vector3(-2.135, 0, 0)
+spread = 13.235
+initial_velocity_min = 1000.0
+initial_velocity_max = 1000.0
+gravity = Vector3(0, 98, 0)
+
+[sub_resource type="Animation" id="Animation_7bhn1"]
+resource_name = "Intro"
+length = 28.295
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/RichTextLabel:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.9, 6.36, 8.633333, 11.124094, 14.8, 18.2, 21.533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["We have lost contact with a spaceship carrying important goods", "Your job is to figure out what happened", "You have been provided with a scanner to search for clues.", "You are advised to use it sparingly.", "It may be activated by holding TAB", "Keep in mind, the range of the scanner is fairly short.", "If you do not hear any clicking, please change position.", "We wish you the best of luck
+-VOSS"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/RichTextLabel:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.6, 2.8666666, 2.9, 4.5, 6.3333335, 6.366667, 7.1794477, 8.633333, 8.666667, 9.1, 11.124094, 11.2, 13.012218, 14.766666, 14.800003, 16.4, 18.154448, 18.187784, 19.712215, 21.466663, 21.5, 23.466667, 25.221115),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Sprite2D2:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(24.233334, 26.25085),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(27.002075),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"switch_scene_to_game"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_ir24y"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/RichTextLabel:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [""]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/RichTextLabel:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Sprite2D2:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ir24y"]
+_data = {
+&"Intro": SubResource("Animation_7bhn1"),
+&"RESET": SubResource("Animation_ir24y")
+}
+
+[node name="Cutscene" type="Node2D" unique_id=20306264]
+script = ExtResource("1_af1qv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1934517970]
+z_index = -61
+position = Vector2(701.5, 373.5)
+scale = Vector2(15.03, 8.47)
+texture = ExtResource("2_pxf6e")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1059212258]
+z_index = -5
+position = Vector2(1272, 290)
+amount = 113
+texture = ExtResource("1_7bhn1")
+lifetime = 2.0
+preprocess = 5.0
+process_material = SubResource("ParticleProcessMaterial_ir24y")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1003481004]
+libraries/ = SubResource("AnimationLibrary_ir24y")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=117838774]
+position = Vector2(689, 320.99997)
+scale = Vector2(1, 2.2400007)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=731352077]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=973698283]
+offset_left = 31.0
+offset_top = 237.0
+offset_right = 1031.0
+offset_bottom = 648.0
+theme_override_colors/default_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+theme_override_font_sizes/normal_font_size = 80
+fit_content = true
+scroll_active = false
+script = ExtResource("2_dl562")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="CanvasLayer/RichTextLabel" unique_id=471110805]
+stream = ExtResource("3_af1qv")
+
+[node name="Sprite2D2" type="Sprite2D" parent="CanvasLayer" unique_id=1386163416]
+modulate = Color(1, 1, 1, 0)
+z_index = 672
+position = Vector2(701.5, 373.5)
+scale = Vector2(15.03, 8.47)
+texture = ExtResource("2_pxf6e")

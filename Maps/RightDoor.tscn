@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bntn80v1flokf"]
+
+[ext_resource type="Script" uid="uid://dk2kg4gunj2pu" path="res://Scripts/door.gd" id="1_kxwgf"]
+[ext_resource type="PackedScene" uid="uid://dwkmoa6irbc7n" path="res://Maps/DoorGame.tscn" id="2_67q4a"]
+[ext_resource type="SpriteFrames" uid="uid://cgmkhfp0o4lvm" path="res://Sprites/rightdoor.tres" id="2_kxwgf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_owduc"]
+size = Vector2(32, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vva0n"]
+size = Vector2(32, 10)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1075357054]
+
+[node name="Door" type="Area2D" parent="." unique_id=864803455]
+script = ExtResource("1_kxwgf")
+minigame_scene = ExtResource("2_67q4a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Door" unique_id=638804302]
+sprite_frames = ExtResource("2_kxwgf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=1841587687]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_owduc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1185602989]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_vva0n")
+
+[connection signal="body_entered" from="Door" to="Door" method="_on_body_entered"]
+[connection signal="body_exited" from="Door" to="Door" method="_on_body_exited"]
+[connection signal="animation_finished" from="Door/AnimatedSprite2D" to="Door" method="_on_animated_sprite_2d_animation_finished"]

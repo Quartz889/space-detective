@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dpwlflrh6ordc"]
+
+[ext_resource type="Script" uid="uid://dk2kg4gunj2pu" path="res://Scripts/door.gd" id="1_htkp0"]
+[ext_resource type="SpriteFrames" uid="uid://cgmkhfp0o4lvm" path="res://Sprites/rightdoor.tres" id="2_htkp0"]
+[ext_resource type="PackedScene" uid="uid://dwkmoa6irbc7n" path="res://Maps/DoorGame.tscn" id="2_jb2i4"]
+[ext_resource type="AudioStream" uid="uid://c4ex1ssbjt4t3" path="res://Sounds/minigame_pass.wav" id="4_0qbot"]
+[ext_resource type="Texture2D" uid="uid://cx0dkwi1d33q5" path="res://Sprites/STAR.png" id="4_gnnhq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_owduc"]
+size = Vector2(12, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vva0n"]
+size = Vector2(4, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1075357054]
+
+[node name="Door" type="Area2D" parent="." unique_id=864803455]
+script = ExtResource("1_htkp0")
+minigame_scene = ExtResource("2_jb2i4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Door" unique_id=638804302]
+sprite_frames = ExtResource("2_htkp0")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=1841587687]
+position = Vector2(-5, 0)
+shape = SubResource("RectangleShape2D_owduc")
+
+[node name="winner" type="AudioStreamPlayer2D" parent="Door" unique_id=1453344287]
+stream = ExtResource("4_0qbot")
+
+[node name="side" type="Node2D" parent="Door" unique_id=1069595058]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1185602989]
+position = Vector2(-6, 0)
+shape = SubResource("RectangleShape2D_vva0n")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1132488692]
+position = Vector2(-6, 0)
+scale = Vector2(1, 4)
+color = Color(0, 0.69715226, 0.69754225, 1)
+texture = ExtResource("4_gnnhq")
+
+[connection signal="body_entered" from="Door" to="Door" method="_on_body_entered"]
+[connection signal="body_exited" from="Door" to="Door" method="_on_body_exited"]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://du4ca6axi1f45"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_4lgk0"]
+
+[resource]
+script = ExtResource("1_4lgk0")
+clue_text = "[b]23/03/1287 Day 9[/b]
+[center]Captain[/center]
+The specimen is loose. We underestimated what we were bringing aboard. Vael believed it was dormant. [b]How wrong he was.[/b]
+Jorin believes the organism tracks electromagnetic signals. He has been reducing our output. I also authorised Okafor to begin assessing options for neutralisation. We are not giving up.
+
+[b]25/03/1287 Day 11[/b]
+[center]Captain[/center]
+Petra is gone. Okafor says she was transmitting on emergency frequencies. Short bursts. She knew the risk. Apparently she was able to get one short response.
+Jorin has gone dark in the engine room. Haven't heard from him in 6 hours.
+Okafor has a theory that the shieling in the reactor maybe able to disorient and imobilise it. He wants to try to lure it in and seal it."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

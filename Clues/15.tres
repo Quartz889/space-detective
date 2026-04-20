@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://cg6hitjs181qb"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_f5lms"]
+
+[resource]
+script = ExtResource("1_f5lms")
+clue_text = "[b]26/03/1287 Day 12[/b]
+[center]Captain[/center]
+Okafor is gone. The lure worked, the thing is in the reactor, but the door had jammed. Okafor managed to fix it, but got stuck inside aswell. As of right now, the organism is contained. It's in the reactor and it can't get out. If you're hearing this, do not go near the reactor or use your scanner near it.
+I've been contemplating about Okafor voting no at Silo Station. One vote. I've been captain for 6 years and never second-guessed a crew vote untill now."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

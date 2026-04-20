@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://csdrq0ep8l5df"]
+
+[ext_resource type="Script" uid="uid://dfftvm5jd64nr" path="res://result.gd" id="1_1xs4h"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="2_55jci"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mk788"]
+bg_color = Color(0.0031203872, 0, 0.107576974, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_myq7g"]
+font_size = 69
+font_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+
+[sub_resource type="Animation" id="Animation_8kypd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("black:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4cf5t"]
+resource_name = "scroll"
+length = 20.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.6, 3, 17.033333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 1100)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("black:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.59, 17.133333, 18.833332),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(19.333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"go_back"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0t31f"]
+_data = {
+&"RESET": SubResource("Animation_8kypd"),
+&"scroll": SubResource("Animation_4cf5t")
+}
+
+[node name="Result" type="Node2D" unique_id=886667241]
+script = ExtResource("1_1xs4h")
+
+[node name="Panel3" type="Panel" parent="." unique_id=585246567]
+z_index = -9
+offset_left = -46.0
+offset_top = -104.0
+offset_right = 1661.0
+offset_bottom = 2431.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mk788")
+
+[node name="Label" type="Label" parent="." unique_id=287648718]
+offset_left = 174.0
+offset_top = 92.0
+offset_right = 930.0
+offset_bottom = 187.0
+text = "You scored x/13 points"
+label_settings = SubResource("LabelSettings_myq7g")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=754596777]
+offset_left = 276.0
+offset_top = 225.0
+offset_right = 884.0
+offset_bottom = 1501.0
+theme_override_colors/default_color = Color(0.007843138, 0.8392157, 0.92941177, 1)
+theme_override_font_sizes/normal_font_size = 52
+bbcode_enabled = true
+text = "Thanks for playing:)
+I know it kinda sucked, if you even got here.
+Hope you had a good time?
+idk what else to add here.
+
+also, thank you Godot maintainers.
+
+-Ignas"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1874957772]
+libraries/ = SubResource("AnimationLibrary_0t31f")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=316508777]
+anchor_mode = 0
+
+[node name="black" type="Sprite2D" parent="." unique_id=1307649280]
+modulate = Color(1, 1, 1, 0)
+z_index = 672
+position = Vector2(701.5, 969.0001)
+scale = Vector2(15.03, 20.380003)
+texture = ExtResource("2_55jci")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://ccc83kif34v2u"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_v12fv"]
+
+[resource]
+script = ExtResource("1_v12fv")
+clue_text = "[b]14/03/1287 Day 0[/b]
+[center]Captain[/center]
+We have departed the Logistics Hub at 6:00 sharp. Full crew, cargo loaded and verified. Vael seems excited about the survey. Good to have someone enthusiastic for the long trip
+
+[b]16/03/1287 Day 2[/b]
+[center]Captain[/center]
+We've docked at Silo Station at 14:00 for the survey. The structure is sound, but it has an atmosphere. The crew found an organism in the maintenance section. Vael said we haven't seen anyone of this species. Per protocol, we put it to vote. Six to one we brought it on board.
+
+Okafor voted no. I noted it."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

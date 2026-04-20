@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://dc6705i8imlhw"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_go8sv"]
+
+[resource]
+script = ExtResource("1_go8sv")
+clue_text = "[b]25/03/1287 Day 11[/b]
+[center]Jorin[/center]
+Petra is gone. I heard something from the emergency band through the wall before it went quiet. I think someone heard her.
+I'm working on the lure mechanism. It's going to be remotely activated, so it should hopefully let me live.
+
+[b]26/03/1287 Day 12[/b]
+[center]Jorin[/center]
+The lure is ready. If it works and someone finds this log. DO NOT USE YOUR SCANNER NEAR THE REACTOR.
+If it doesn't work, then go hide in the reactor."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

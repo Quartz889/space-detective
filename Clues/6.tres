@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://g7yjgqkce4m0"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_ap5bp"]
+[ext_resource type="Texture2D" uid="uid://5jgpvckqfml7" path="res://Sprites/deaths.png" id="1_qbyw3"]
+
+[resource]
+script = ExtResource("1_ap5bp")
+clue_image = ExtResource("1_qbyw3")
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

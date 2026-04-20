@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://b0foiv6bjftff"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_1qxwa"]
+
+[resource]
+script = ExtResource("1_1qxwa")
+clue_text = "[b]24/03/1287 Day 10[/b]
+[center]Lena[/center]
+Reyes. Male, 33. Sustained blunt force to the head, has multiple rib fractures. Wounds do not seem to match any weapon pattern - force distribution is wrong, too spread out, almost like a pressure impact rather than a strike. Some kind of biological residue is on the wounds, it's translucent, slightly bioluminescent. I'll collect samples.
+No sign of the organism in the medical bay. Going to keep the door sealed.
+
+[b]25/03/1287 Day 11[/b]
+[center]Lena[/center]
+Vael came to me this morning with skin irritation on his right arm. Upon examination - looks just like the residue I collected from Reyes. He must have touched something in the cargo hold. I've started healing it, but it's progression is faster than you'd expect from a simple chemical irritant.
+By evening Vael was a vegetable. I think he knew he was going to."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

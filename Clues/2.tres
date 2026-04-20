@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://dgoxkn3gfq3lb"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="2_bstld"]
+
+[resource]
+script = ExtResource("2_bstld")
+clue_text = "[b]17/03/1287 Day 3[/b]
+[center]Reyes[/center]
+It is day 3 I think. We'd stopped at Silo Station the day before for a survey sweep. The place is decomissioned, been so for eleven years, smelled like it too. In the lower maintenance section, we found something: a large animal, hibernating in the dark. Vael nearly had a heart attack he was so excited. Captain decided to vote - bring it back for study or leave it. We voted six to one to bring it. Okafor was the one. He said he had a bad feeling. He always has a bad feeling.
+
+We've got it in a reinforced container in the cargo hold. Vael's been down there every few hours running tests. He says it's completely dormant, probably been that way for years. I went down this morning to take a looks and I swear when I pressed on my radio near the container, it - I don't know. Shifted. Just a little. Vael says I'm imagining things.
+
+Probably nothing."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

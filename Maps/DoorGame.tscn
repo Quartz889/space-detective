@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dwkmoa6irbc7n"]
+
+[ext_resource type="Script" uid="uid://m7rhieuhhh0t" path="res://Maps/door_game.gd" id="1_ljaim"]
+[ext_resource type="PackedScene" uid="uid://b4ocoe58il00r" path="res://Maps/Anomaly.tscn" id="2_41djf"]
+[ext_resource type="AudioStream" uid="uid://vdv3pm2xexo1" path="res://Sounds/minigame.wav" id="3_3dwog"]
+[ext_resource type="AudioStream" uid="uid://dobm5lmvyut3q" path="res://Sounds/minigame_good.wav" id="4_tgs4j"]
+[ext_resource type="AudioStream" uid="uid://b8yqri33slx42" path="res://Sounds/minigame_bad.wav" id="5_5xsk8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5xsk8"]
+bg_color = Color(0.003921569, 0, 0.24313726, 0.627451)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_41djf"]
+size = Vector2(28, 35)
+
+[sub_resource type="Curve2D" id="Curve2D_3dwog"]
+
+[node name="DoorGame" type="CanvasLayer" unique_id=423557164]
+process_mode = 3
+script = ExtResource("1_ljaim")
+anomaly_scene = ExtResource("2_41djf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1049730939]
+offset_left = -52.0
+offset_top = 108.0
+offset_right = 1181.0
+offset_bottom = 538.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_5xsk8")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1787757881]
+points = PackedVector2Array(335, 128, 335, 526)
+width = 12.47
+
+[node name="Label" type="Label" parent="." unique_id=1732502618]
+offset_left = 390.0
+offset_top = 582.0
+offset_right = 712.0
+offset_bottom = 810.0
+text = "Press space when a glitch is over the line"
+
+[node name="JudgmentLine" type="Area2D" parent="." unique_id=200168518]
+position = Vector2(572, 238)
+scale = Vector2(1, 18.84)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="JudgmentLine" unique_id=791693310]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_41djf")
+
+[node name="ColorRect" type="ColorRect" parent="JudgmentLine" unique_id=779442387]
+process_mode = 3
+offset_left = -2.0
+offset_top = -9.819532
+offset_right = 3.0
+offset_bottom = 17.569
+
+[node name="Path2D" type="Path2D" parent="." unique_id=916112063]
+curve = SubResource("Curve2D_3dwog")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=754249316]
+
+[node name="Timer" type="Timer" parent="." unique_id=231057652]
+
+[node name="loop" type="AudioStreamPlayer2D" parent="." unique_id=1461476145]
+stream = ExtResource("3_3dwog")
+
+[node name="good" type="AudioStreamPlayer2D" parent="." unique_id=1376107747]
+stream = ExtResource("4_tgs4j")
+
+[node name="bad" type="AudioStreamPlayer2D" parent="." unique_id=1498815433]
+stream = ExtResource("5_5xsk8")

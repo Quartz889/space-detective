@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://q4tgdl0wychd"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_dfm2q"]
+
+[resource]
+script = ExtResource("1_dfm2q")
+clue_text = "[b]26/03/1287 Day 12[/b]
+[center]Lena[/center]
+Only 4 of us left. Me, Petra, Jorin, Okafor and the captain. Five.
+I haven't slept, can't even get the math right.
+The organism isn't malicious. I observed it twice through the window in the cargo hold door. It moves slowly, doesn't appear to hund unless something draws its attention. It's just doing what it evolved to do. Back where it came from, electromagnetic signals meant food. [i]We sound like food to it.[/i]
+It's all our fault. We put it in a box. We"
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://qp6a751yw268"]
+
+[ext_resource type="Script" uid="uid://bdeougkxk0rob" path="res://Maps/monster.gd" id="1_5w0nr"]
+[ext_resource type="Texture2D" uid="uid://cdjfnbwbp7s3v" path="res://Sprites/monster.png" id="2_i7r4a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o003e"]
+size = Vector2(509, 512)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5w0nr"]
+size = Vector2(560, 557)
+
+[node name="Monster" type="CharacterBody2D" unique_id=651466881 groups=["Monster"]]
+scale = Vector2(0.085, 0.085)
+motion_mode = 1
+script = ExtResource("1_5w0nr")
+paranoia_threshold = 80.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2011039483]
+position = Vector2(70.58823, -2.1684043e-19)
+scale = Vector2(31.61765, 32.352943)
+texture = ExtResource("2_i7r4a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1206325627]
+position = Vector2(1.5, 0)
+shape = SubResource("RectangleShape2D_o003e")
+disabled = true
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1274825390]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1034102847]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1480673662]
+position = Vector2(1, 8.5)
+shape = SubResource("RectangleShape2D_5w0nr")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

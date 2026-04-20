@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c56notbtqxev4"]
+
+[ext_resource type="Script" uid="uid://b028l80sq5i5x" path="res://Scripts/end_game.gd" id="1_rvkte"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0q6u1"]
+
+[node name="EndGame" type="Area2D" unique_id=766550154]
+script = ExtResource("1_rvkte")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=589798231]
+shape = SubResource("RectangleShape2D_0q6u1")
+disabled = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

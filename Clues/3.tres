@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://bj4b6jyv1hh6i"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_8ud87"]
+
+[resource]
+script = ExtResource("1_8ud87")
+clue_text = "[b]19/03/1287 Day 5[/b]
+[center]Jorin[/center]
+Vael's been running active scans on the specimen every few hours. I swear, every time he does - the instruments go crazy. He told me it was just interference from the scanning equipment, nothing strange. I don't know though, the scans line up too well. Something in that container is responding.
+[b]21/03/1287 Day 7[/b]
+[center]Jorin[/center]
+I've checked the logs from the last 4 days. They all line up with the scans. Routine comms checks, anything gets a response from that thing. Vael just shut me down again, so I asked him how he knew it wasn't dangerous...
+He didn't respond.
+I'm not crazy, he is."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

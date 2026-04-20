@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://elwrk3dk3h7i"]
+
+[ext_resource type="Script" uid="uid://cwwqvomf3q5qr" path="res://warning.gd" id="1_8hufe"]
+[ext_resource type="Texture2D" uid="uid://ccxm6ml6qtjy0" path="res://Sprites/dark.png" id="2_0b8um"]
+[ext_resource type="Texture2D" uid="uid://f0pu10oxiq0t" path="res://Sprites/headphones.png" id="3_q1tw2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_peogu"]
+font_size = 55
+
+[sub_resource type="Animation" id="Animation_7ao46"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("foreground:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_gwjmw"]
+resource_name = "animation"
+length = 7.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("foreground:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.03, 5.98, 6.88),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(7),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"switch"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hgpoh"]
+_data = {
+&"RESET": SubResource("Animation_7ao46"),
+&"animation": SubResource("Animation_gwjmw")
+}
+
+[node name="Warning" type="Node2D" unique_id=1100345352]
+script = ExtResource("1_8hufe")
+
+[node name="black" type="Sprite2D" parent="." unique_id=981183885]
+position = Vector2(701.5, 969.0001)
+scale = Vector2(15.03, 20.380003)
+texture = ExtResource("2_0b8um")
+
+[node name="Label" type="Label" parent="." unique_id=1682616566]
+offset_left = 85.0
+offset_top = 99.0
+offset_right = 1090.0
+offset_bottom = 175.0
+text = "Warning: Heaphones are recomended"
+label_settings = SubResource("LabelSettings_peogu")
+
+[node name="Headphones" type="Sprite2D" parent="." unique_id=1058528988]
+position = Vector2(561, 366)
+scale = Vector2(24.9375, 24.9375)
+texture = ExtResource("3_q1tw2")
+
+[node name="foreground" type="Sprite2D" parent="." unique_id=1891726740]
+z_index = 78
+position = Vector2(701.5, 969.0001)
+scale = Vector2(15.03, 20.380003)
+texture = ExtResource("2_0b8um")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1257759003]
+libraries/ = SubResource("AnimationLibrary_hgpoh")

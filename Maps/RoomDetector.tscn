@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d173y6xxwtdb4"]
+
+[ext_resource type="Script" uid="uid://dc0ojh4fgxtd7" path="res://Maps/room_detector.gd" id="1_uoj7m"]
+[ext_resource type="Texture2D" uid="uid://d3r2amcisq62n" path="res://Sprites/light.png" id="2_qqs4b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qqs4b"]
+
+[node name="RoomDetector" type="Area2D" unique_id=1312666175]
+script = ExtResource("1_uoj7m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=998633260]
+shape = SubResource("RectangleShape2D_qqs4b")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1673411406]
+energy = 1.9
+texture = ExtResource("2_qqs4b")

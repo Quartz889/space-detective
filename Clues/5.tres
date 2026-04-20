@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ClueData" format=3 uid="uid://bavlhpr6y5dcg"]
+
+[ext_resource type="Script" uid="uid://4x3tfc5g0yhd" path="res://Scripts/ClueData.gd" id="1_h68qr"]
+
+[resource]
+script = ExtResource("1_h68qr")
+clue_text = "[b]24/03/1287 Day 10[/b]
+[center]Jorin[/center]
+This is Jorin, chief engineer of the RSS Calypso. If you are reading this, then you are on this ship and you are probably doing what I did - scanning everyhing, trying to figure out what happened here. Stop. Please stop. Whatever you are using to scan, put it down. It hears the signal. That's how it finds you. [i]That's how it found Reyes[/i]
+
+I've been shutting down systems one by one. Anything that broadcasts, anything that emits. Everything's getting shut down. It's the best I can do. If you need to scan anything. Do it fast.
+
+I don't even know if this log will even... Just be quiet. Be as quiet as you can."
+metadata/_custom_type_script = "uid://4x3tfc5g0yhd"

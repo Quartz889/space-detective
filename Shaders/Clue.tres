@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://3w1678urebfp"]
+
+[ext_resource type="Shader" uid="uid://c7n181v131ilb" path="res://Shaders/clue.gdshader" id="1_nv8n8"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1_nv8n8")
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_thickness = 0.0310000014725
+shader_parameter/proximity_fade = 0.0
+shader_parameter/active = true
